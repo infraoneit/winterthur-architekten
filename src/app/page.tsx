@@ -237,7 +237,7 @@ export default function Home() {
             >
               <div className="relative aspect-[4/5] rounded-2xl overflow-hidden">
                 <Image
-                  src="/images/about/architektur_leidenschaft.png"
+                  src="/images/about/architektur_about-us.png"
                   alt="Architektur mit Leidenschaft"
                   fill
                   className="object-cover"
