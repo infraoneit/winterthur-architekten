@@ -75,7 +75,7 @@ const services = [
 
 // Statistics data
 const statistics = [
-  { number: "15+", label: "Jahre Erfahrung", description: "in Architektur und Bauwesen" },
+  { number: "10+", label: "Jahre Erfahrung", description: "in Architektur und Bauwesen" },
   { number: "50+", label: "Projekte", description: "erfolgreich realisiert" },
   { number: "100%", label: "Engagement", description: "für Ihre Vision" },
   { number: "5", label: "Leistungsbereiche", description: "aus einer Hand" },
@@ -352,7 +352,7 @@ export default function Home() {
       {/* Services Section */}
       <ServicesSection services={services} />
 
-      {/* Testimonials Section */}
+      {/* Testimonials Section - temporarily hidden
       <section className="py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
@@ -379,7 +379,6 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300"
               >
-                {/* Stars */}
                 <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
                     <svg
@@ -408,6 +407,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      */}
 
       {/* Certifications Section */}
       <section className="py-16 bg-white border-y border-gray-100">

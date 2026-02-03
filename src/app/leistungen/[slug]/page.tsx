@@ -11,7 +11,7 @@ const servicesData: Record<string, any> = {
   architektur: {
     title: "Architektur",
     icon: "🏛️",
-    heroImage: "/images/projects/project_efh_thailand.jpg",
+    heroImage: "/images/services/hero_architektur.png",
     shortDescription: "Aufnahmen und Bestandespläne, Entwürfe, Baueingaben sowie Bauprojekte, Ausschreibungspläne, Ausführungspläne, Detailpläne.",
     fullDescription: "Von der ersten Idee bis zur Fertigstellung begleiten wir Sie durch alle Phasen Ihres Bauprojekts. Unsere Architekturleistungen umfassen die komplette Planung und Projektierung von Neubauten, Umbauten und Sanierungen. Mit einem ganzheitlichen Ansatz entwickeln wir massgeschneiderte Lösungen, die Ihre individuellen Bedürfnisse mit höchsten ästhetischen und funktionalen Ansprüchen verbinden.",
     detailedSections: [
@@ -39,12 +39,12 @@ const servicesData: Record<string, any> = {
       "Ausschreibungspläne und Vergabe",
       "Ausführungspläne und Detailpläne",
     ],
-    relatedProjects: ["neubau-efh-thailand", "aufstockung-efh-diessenhofen"],
+    relatedProjects: ["neubau-efh-thailand", "neubau-futtersilo-kaelberauslauf", "aufstockung-efh-diessenhofen"],
   },
   innenarchitektur: {
     title: "Innenarchitektur",
     icon: "🛋️",
-    heroImage: "/images/projects/project_aufstockung_diessenhofen.png",
+    heroImage: "/images/services/hero_innenarchitektur.png",
     shortDescription: "Gebäudegrundrisse, Entwürfe, Farbberatungen, Raumkonzepte für die Region Schaffhausen und Umgebung.",
     fullDescription: "Wir gestalten Innenräume, die funktional und ästhetisch überzeugen. Von der Raumplanung über die Materialauswahl bis zur Farbgestaltung entwickeln wir massgeschneiderte Lösungen, die Ihren Lebensstil widerspiegeln und Wohlbefinden schaffen.",
     detailedSections: [
@@ -72,12 +72,12 @@ const servicesData: Record<string, any> = {
       "Küchen- und Badplanung",
       "Visualisierungen",
     ],
-    relatedProjects: ["aufstockung-efh-diessenhofen"],
+    relatedProjects: ["neubau-efh-thailand", "neubau-futtersilo-kaelberauslauf", "aufstockung-efh-diessenhofen"],
   },
   statik: {
     title: "Statik",
     icon: "📐",
-    heroImage: "/images/projects/project_futtersilo.jpg",
+    heroImage: "/images/services/hero_statik.png",
     shortDescription: "Tragwerksplanung und statische Berechnungen für sichere und effiziente Baustrukturen.",
     fullDescription: "Unsere statischen Berechnungen gewährleisten die Sicherheit und Stabilität Ihres Bauwerks. Wir arbeiten mit modernsten Berechnungsmethoden und berücksichtigen alle relevanten Normen und Vorschriften.",
     detailedSections: [
@@ -105,12 +105,12 @@ const servicesData: Record<string, any> = {
       "Erdbebensicherheit",
       "Sanierungskonzepte",
     ],
-    relatedProjects: ["neubau-futtersilo-kaelberauslauf", "aufstockung-efh-diessenhofen"],
+    relatedProjects: ["neubau-efh-thailand", "neubau-futtersilo-kaelberauslauf", "aufstockung-efh-diessenhofen"],
   },
   bauleitung: {
     title: "Bauleitung",
     icon: "👷",
-    heroImage: "/images/projects/project_futtersilo.jpg",
+    heroImage: "/images/services/hero_bauleitung.png",
     shortDescription: "Professionelle Bauüberwachung und Koordination aller Gewerke für einen reibungslosen Bauablauf.",
     fullDescription: "Als Ihr Bauleiter koordinieren wir alle am Bau beteiligten Unternehmen und sorgen für die termingerechte und qualitativ hochwertige Ausführung Ihres Projekts. Wir sind Ihr Ansprechpartner auf der Baustelle.",
     detailedSections: [
@@ -138,12 +138,12 @@ const servicesData: Record<string, any> = {
       "Abnahmen und Mängelbehebung",
       "Dokumentation",
     ],
-    relatedProjects: ["neubau-futtersilo-kaelberauslauf", "neubau-efh-thailand"],
+    relatedProjects: ["neubau-efh-thailand", "neubau-futtersilo-kaelberauslauf", "aufstockung-efh-diessenhofen"],
   },
   brandschutz: {
     title: "Brandschutz",
     icon: "🔥",
-    heroImage: "/images/projects/project_aufstockung_diessenhofen.png",
+    heroImage: "/images/services/hero_brandschutz.png",
     shortDescription: "Brandschutzkonzepte und -nachweise gemäss aktuellen Vorschriften und Normen.",
     fullDescription: "Wir erstellen Brandschutzkonzepte und -nachweise für Ihr Bauprojekt. Dabei berücksichtigen wir alle relevanten Vorschriften und arbeiten eng mit den zuständigen Behörden zusammen, um die Sicherheit Ihres Gebäudes zu gewährleisten.",
     detailedSections: [
@@ -171,7 +171,7 @@ const servicesData: Record<string, any> = {
       "Behördenkoordination",
       "Brandschutzberatung",
     ],
-    relatedProjects: ["aufstockung-efh-diessenhofen", "neubau-futtersilo-kaelberauslauf"],
+    relatedProjects: ["neubau-efh-thailand", "neubau-futtersilo-kaelberauslauf", "aufstockung-efh-diessenhofen"],
   },
 };
 
@@ -485,8 +485,6 @@ export default function ServiceDetailPage() {
         </div>
       </section>
 
-      {/* Spacer for sticky CTA */}
-      <div className="h-20" />
     </>
   );
 }

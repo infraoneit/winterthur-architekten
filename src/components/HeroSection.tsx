@@ -38,26 +38,46 @@ export default function HeroSection({
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-6 w-full">
         <div className="max-w-3xl">
-          {/* Logo Animation - Flying in from left */}
+          {/* Logo Animation - Premium floating effect */}
           <motion.div
-            initial={{ opacity: 0, x: -200, scale: 0.8 }}
-            animate={{ opacity: 1, x: 0, scale: 1 }}
+            initial={{ opacity: 0, y: -100, scale: 0.5, rotateX: 45 }}
+            animate={{ opacity: 1, y: 0, scale: 1, rotateX: 0 }}
             transition={{
-              duration: 1,
+              duration: 1.2,
               delay: 0.3,
-              ease: [0.25, 0.46, 0.45, 0.94],
+              ease: [0.16, 1, 0.3, 1],
+              opacity: { duration: 0.8 },
+              scale: { duration: 1.2, ease: [0.34, 1.56, 0.64, 1] },
             }}
             className="mb-8"
           >
-            <div className="relative w-24 h-24 md:w-32 md:h-32">
+            <motion.div
+              animate={{
+                y: [0, -8, 0],
+              }}
+              transition={{
+                duration: 4,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
+              className="relative w-32 h-32 md:w-40 md:h-40"
+            >
               <Image
-                src="/images/logo/logo_weiss_schwarz.png"
-                alt="Peer Höpli Architektur Logo"
+                src="/images/logo/winterthur-architekten-logo-original.png"
+                alt="Winterthur Architekten Logo"
                 fill
-                className="object-contain invert drop-shadow-2xl"
+                className="object-contain drop-shadow-2xl"
               />
-            </div>
+              {/* Glow effect */}
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: [0.3, 0.6, 0.3] }}
+                transition={{ duration: 3, repeat: Infinity }}
+                className="absolute inset-0 bg-amber-500/20 blur-2xl rounded-full -z-10"
+              />
+            </motion.div>
           </motion.div>
+
 
           {/* Title */}
           <motion.h1
