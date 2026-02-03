@@ -114,7 +114,7 @@ export default function Navigation() {
                 initial={{ opacity: 0, x: -50 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
-                className="flex items-center gap-3"
+                className="hidden md:flex items-center gap-3"
               >
                 <div className="relative w-16 h-16 md:w-28 md:h-28">
                   <Image
@@ -202,7 +202,7 @@ export default function Navigation() {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden relative z-10 p-2"
+              className="md:hidden relative z-10 p-2 ml-auto"
               aria-label="Menu"
             >
               <div className="w-6 h-5 relative flex flex-col justify-between">
